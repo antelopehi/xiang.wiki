@@ -1,19 +1,26 @@
-1. 首先複製專案。
+1. 首先複製專案。<br>
   `git clone https://github.com/DevDG/dg_case.git`
 
-2. 命令列切到該專案切到新的分支。
- `git checkout -b 口口-口口口`
- checkout -b =>git branch 口口-口口口 加 git checkout 口口-口口口
+2. 命令列切到該專案切到新的分支。<br>
+ `git checkout -b 口口-口口口`<br>
+ checkout -b 等於 git branch 口口-口口口 加 git checkout 口口-口口口
 
-3. 開始修改檔案。
- `git add -u`(保含刪除檔案的異動)
- `git add .`(不包含刪除檔案的異動)
- `git add 口口口口.口口口`(記錄單檔)
+3. 開始修改檔案。<br>
+ `git add -u`(保含刪除檔案的異動)<br>
+ `git add .`(不包含刪除檔案的異動)<br>
+ `git add 口口口口.口口口`(記錄單檔)<br>
 
-4. 小階段小階段commit。(可重複3-4多次。)
- `git commit -m "主題"`
-  主題有 
-* add- 
-* edit-
-* del-
-5. 修改好了推上 git push origin 口口-口口口
+4. 小階段小階段commit。(可重複3-4多次。)<br>
+ `git commit -m "主題"`<br>
+  主題有 <br>
+  * add- 
+  * edit-
+  * del-
+5. 修改好了推上 git push origin 口口-口口口<br>
+
+1. 線上合併跟討論。
+
+1. 結束後開新任務 本地端 命令列切到 master 拉下最新的檔案。
+ `git pull --all`
+
+重複2到7 結束開發流程。
