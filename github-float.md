@@ -3,6 +3,8 @@
 
 2. 命令列切到該專案切到新的分支。<br>
  `git checkout -b 口口-口口口`<br>
+分支標題為英文為主。並以中間現連接.
+ 若是需要即時修正線上錯誤必須以'Hotfix-' 開頭
  checkout -b 等於 git branch 口口-口口口 加 git checkout 口口-口口口
 
 3. 開始修改檔案。<br>
@@ -11,11 +13,14 @@
  `git add 口口口口.口口口`(記錄單檔)<br>
 
 4. 小階段小階段commit。(可重複3-4多次。)<br>
- `git commit -m "主題"`<br>
-  主題有 <br>
-  * add- 
-  * edit-
-  * del-
+ `git commit -m "動作＋內容(空白區隔)"`<br>
+  動作有 <br>
+  * Add 新增程式碼 
+  * Remove 移除程式碼
+  * Fix 修改內容。
+  * Refactor 重構
+  * Delete 刪除檔案
+
 5. 修改好了推上 git push origin 口口-口口口<br>
 
 1. 線上合併跟討論。
@@ -28,8 +33,7 @@
 重複2到7 結束開發流程。
 
 
+
 git status 
 察看目前版本狀況。
 modified:修改
-
-
